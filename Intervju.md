@@ -29,3 +29,9 @@
 15. Ako neki predmet recimo imamo 4 puta sedmično, da li da ih razvrstamo u parove po 2, ili svaki različito, ili svi zajedno, ili pak da se omogući opcija za pojedini predmet da se stavi preferirani način?
 
 16. Da li aplikacija treba imati više jezika?
+
+17. Da li postoji još opcija a koje nisu ispitane prethodnim pitanjima?
+
+18. Da li postoje još neki dodatni zahtjevi koje je potrebno uraditi?
+
+19. Da li postoje neke preferencije vezano za dizajn (tamna ili svijetla tema i sl)?
